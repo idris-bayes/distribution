@@ -19,4 +19,5 @@ modules = Statistics.Distribution
         , Statistics.Distribution.Hypergeometric
         , Statistics.Distribution.Poisson
         , Statistics.Distribution.Dirichlet
+        , Statistics.Distribution.Pareto
         , Statistics.Distribution.GSL
